@@ -1,2 +1,2 @@
-* [Portainer Install](https://github.com/ArandaJ/docker/wiki/Portainer-Install "Portainer Install")
 * [Docker & Docker Compose Install](https://github.com/ArandaJ/docker/wiki/Docker-and-Docker-Compose-Install-on-CentOS-8 "Docker & Docker Compose Install")
+* [Portainer Install](https://github.com/ArandaJ/docker/wiki/Portainer-Install "Portainer Install")
